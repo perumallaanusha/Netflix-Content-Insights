@@ -1,12 +1,12 @@
 # 🎬 Netflix Content Insights
 
-An interactive data analytics dashboard built using Python and Streamlit to explore Netflix movies and TV shows. This project provides insights into Netflix's content library through data analysis, interactive visualizations, and dynamic filters.
+An interactive data analytics dashboard built using **Python, Pandas, Plotly, and Streamlit** to explore Netflix movies and TV shows. This project provides insights into Netflix's content library through data analysis, interactive visualizations, and dynamic filters.
 
 ## 🚀 Live Dashboard
 
 **[View Netflix Content Insights](https://my-netflix-data-project.streamlit.app/)**
 
-## Dashboard Preview
+## 📸 Dashboard Preview
 
 ![Netflix Content Insights Dashboard](images/netflix_dashboard.png)
 
@@ -14,17 +14,32 @@ An interactive data analytics dashboard built using Python and Streamlit to expl
 
 Netflix Content Insights is a data analytics project designed to explore and understand the distribution of movies and TV shows available on Netflix.
 
-The dashboard allows users to interactively analyze content based on content type, country, and release year range.
+The dashboard allows users to interactively analyze Netflix content based on content type, country, and release year range.
 
 ## ✨ Key Features
 
 - **Interactive Dashboard:** Explore Netflix content through an interactive Streamlit application.
 - **KPI Cards:** Display total titles, movies, TV shows, and country entries.
-- **Content Type Analysis:** Compare movies and TV shows.
+- **Content Type Analysis:** Compare the distribution of movies and TV shows.
 - **Country Analysis:** Explore Netflix content across different countries.
-- **Release Year Analysis:** Analyze content trends across release years.
+- **Release Year Analysis:** Analyze content trends across different years.
+- **Genre Analysis:** Identify the most popular genres on Netflix.
+- **Content Ratings Analysis:** Explore the distribution of content ratings.
 - **Dynamic Filters:** Filter dashboard results by content type, country, and release year range.
-- **Interactive Visualizations:** Explore insights through Plotly charts.
+- **Interactive Visualizations:** Explore insights through interactive Plotly charts.
+- **Dataset Preview:** View Netflix dataset records directly in the dashboard.
+
+## 📊 Dashboard Sections
+
+The dashboard includes the following analytical sections:
+
+1. Netflix Overview
+2. Movies vs TV Shows
+3. Content Added Over the Years
+4. Top 10 Countries
+5. Popular Genres
+6. Content Ratings Distribution
+7. Netflix Dataset Preview
 
 ## 🛠️ Technologies Used
 
@@ -38,25 +53,28 @@ The dashboard allows users to interactively analyze content based on content typ
 | Jupyter Notebook | Exploratory Data Analysis |
 | Git & GitHub | Version control |
 
-
 ## 📁 Project Structure
 
 ```text
 Netflix-Content-Insights/
+│
 ├── dashboard/
 │   └── app.py
+│
 ├── data/
 │   ├── netflix_cleaned.csv
 │   └── netflix_titles.csv
+│
 ├── images/
 │   └── netflix_dashboard.png
+│
 ├── notebooks/
 │   └── Netflix_Content_Insights.ipynb
+│
 ├── .gitignore
 ├── README.md
 └── requirements.txt
 ```
-
 
 ## 📊 Dataset
 
@@ -115,11 +133,20 @@ Streamlit will provide a local URL, usually:
 http://localhost:8501
 ```
 
+## 🧪 Testing and Validation
+
+- Successfully deployed the dashboard using Streamlit Community Cloud.
+- Verified that all three dashboard filters work correctly on the deployed application.
+- Tested content type filtering.
+- Tested country filtering.
+- Tested release year range filtering.
+- Confirmed that dashboard visualizations and KPI cards update based on the selected filters.
+
 ## 🌐 Deployment
 
 The application is deployed using **Streamlit Community Cloud**.
 
-Live URL: https://my-netflix-data-project.streamlit.app/
+**Live Dashboard:** https://my-netflix-data-project.streamlit.app/
 
 ## 👩‍💻 Author
 
@@ -129,4 +156,4 @@ GitHub: [perumallaanusha](https://github.com/perumallaanusha)
 
 ---
 
-⭐ If you find this project interesting, feel free to explore the repository and dashboard!
+⭐ If you find this project interesting, feel free to explore the repository and the live dashboard!
