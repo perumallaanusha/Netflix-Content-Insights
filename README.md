@@ -6,6 +6,10 @@ An interactive data analytics dashboard built using Python and Streamlit to expl
 
 **[View Netflix Content Insights](https://my-netflix-data-project.streamlit.app/)**
 
+## Dashboard Preview
+
+![Netflix Content Insights Dashboard](images/netflix_dashboard.png)
+
 ## 📌 Project Overview
 
 Netflix Content Insights is a data analytics project designed to explore and understand the distribution of movies and TV shows available on Netflix.
