@@ -38,27 +38,21 @@ The dashboard allows users to interactively analyze content based on content typ
 | Jupyter Notebook | Exploratory Data Analysis |
 | Git & GitHub | Version control |
 
-## 📂 Project Structure
+# Project Structure
 
-```text
 Netflix-Content-Insights/
-│
 ├── dashboard/
 │   └── app.py
-│
 ├── data/
 │   ├── netflix_cleaned.csv
 │   └── netflix_titles.csv
-│
 ├── images/
-│
+│   └── netflix_dashboard.png
 ├── notebooks/
 │   └── Netflix_Content_Insights.ipynb
-│
 ├── .gitignore
 ├── README.md
 └── requirements.txt
-```
 
 ## 📊 Dataset
 
